@@ -1,6 +1,6 @@
 'use strict';
-const V = 'fitplan-v6b';
-const CORE = ['./', 'index.html', 'styles.css', 'data.js', 'calc.js', 'app1.js', 'app2.js', 'app3a.js', 'app3b.js', 'exinfo.js', 'app4.js', 'app5.js', 'app6.js', 'app7.js', 'app8.js', 'app9.js', 'app10.js', 'app11.js', 'logo.svg', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
+const V = 'fitplan-v6c';
+const CORE = ['./', 'index.html', 'styles.css', 'data.js', 'calc.js', 'app1.js', 'app2.js', 'app3a.js', 'app3b.js', 'exinfo.js', 'app4.js', 'app5.js', 'app6.js', 'app7.js', 'app8.js', 'app9.js', 'app10.js', 'app11.js','app12.js', 'logo.svg', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim()));
